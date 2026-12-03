@@ -5,8 +5,6 @@ namespace: authorworks
 
 resources:
   - ../../base-minimal
-  - sealed-secrets.yaml
-  - forgejo-sealed-secret.yaml
   - content-worker.yaml
 
 patches:
